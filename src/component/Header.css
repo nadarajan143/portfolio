@@ -1,0 +1,161 @@
+body{
+  background-color: #e8ebeb;
+}
+.header {
+  width: vw;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 80px;
+  background: linear-gradient(90deg, #020617);
+}
+.logo {
+  color: #38bdf8;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+.nav {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+a{
+  text-decoration: none;
+}
+
+.nav li a{
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  font-size: 1.3rem;
+}
+
+.nav li a:hover {
+  color: #38bdf8;
+}
+/* Main container */
+.container1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  min-height: 90vh;
+}
+
+/* Text area */
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #00e0ff;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #dcdcdc;
+  max-width: 450px;
+}
+
+/* Image area */
+.hero-img img {
+  border-radius: 50%;
+  border: 4px solid #00e0ff;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(0, 224, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .container1 {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 40px 5%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-img img {
+    margin-bottom: 25px;
+  }
+}
+
+/* Main container */
+.conftainer2 {
+  padding: 80px 10%;
+  background-color: #0f2027;
+  color: #ffffff;
+}
+
+/* Heading */
+.about-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-head h2 {
+  font-size: 36px;
+  color: #00e0ff;
+  position: relative;
+}
+
+/* underline effect */
+.about-head h2::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background-color: #00e0ff;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+.btn{
+  font-size: 1.5rem;
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background-color:white;
+  color:#055a7e;
+  font-family: 'Times New Roman', Times, serif;
+  border: none;
+  cursor: pointer;
+}
+
+/* Content box */
+.about {
+  max-width: 900px;
+  margin: auto;
+  background: #203a43;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 224, 255, 0.15);
+}
+
+/* Text */
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #e0e0e0;
+  
+}

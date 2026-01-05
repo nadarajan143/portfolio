@@ -1,0 +1,43 @@
+/* Main section */
+.container2 {
+  padding: 80px 10%;
+  /* background: linear-gradient(135deg, #0f2027, #203a43); */
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.about {
+  max-width: 900px;
+  background: #2c5364;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(0, 224, 255, 0.2);
+}
+
+/* Heading */
+.about-head {
+  text-align: center;
+  font-size: 36px;
+  color: #00e0ff;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+/* Underline effect */
+.about-head::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background-color: #00e0ff;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* Text */
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #e6e6e6;
+}
